@@ -1,0 +1,13 @@
+.git
+.github
+.dvc
+__pycache__
+*.pyc
+.pytest_cache
+data/
+mlflow.db
+reports/
+src/
+tests/
+*.md
+repo.zip
