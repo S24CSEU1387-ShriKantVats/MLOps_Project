@@ -1,0 +1,19 @@
+data:
+  train_path: data/raw/train.csv
+  later_path: data/raw/later.csv
+  holdout_path: data/raw/holdout_features.csv
+
+features:
+  numeric: [drivers_nearby, distance_to_driver_km, hour, rain_mm, surge, road_closures]
+  categorical: [car_type, zone]
+  target: pickup_eta_min
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: mp116-pickup-eta
+  model_name: mp116-pickup-model
+ 
+runs:
+  - {n_estimators: 50, max_depth: 5}
+  - {n_estimators: 100, max_depth: 8}
+  - {n_estimators: 200, max_depth: 12}
