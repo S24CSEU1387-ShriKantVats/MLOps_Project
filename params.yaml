@@ -1,0 +1,13 @@
+data:
+  train_path: data/raw/train.csv
+  later_path: data/raw/later.csv
+  holdout_path: data/raw/holdout_features.csv
+
+mlflow:
+  experiment_name: mp116-pickup-eta
+  model_name: mp116-pickup-model
+
+runs:
+  - {n_estimators: 50, max_depth: 5}
+  - {n_estimators: 100, max_depth: 8}
+  - {n_estimators: 200, max_depth: 12}
