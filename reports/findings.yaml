@@ -2,11 +2,10 @@
 # The marking tool reads this file. Write null only where the comment says so.
 # Use the exact column names and group values from your data files.
 
-group_id: "G210"          # your group id, e.g. "G042"
+group_id: "G210"
 problem_id: "MP116"
 
 data_issues:
-  data_issues:
   leaking_column:
     present: true
     column: "actual_pickup_after_min"
@@ -40,22 +39,22 @@ tracking:
   experiment_name: "mp116-pickup-eta"
   best_run_id: "332a5aa82ec34c93b4cc31c4baa93a2b"
   registered_model_name: "mp116-pickup-model"
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
-  psi:                     # cleaned train.csv vs later.csv, 10 bins
-    drivers_nearby: null
-    distance_to_driver_km: null
-    hour: null
-    rain_mm: null
-    surge: null
-    road_closures: null
-  most_drifted_feature: null
-  mae_by_group:            # v1 on later.csv, per value of zone
-    'Airport': null
-    'Old City': null
-    'Tech Park': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+  psi:
+    drivers_nearby: 0.068884
+    distance_to_driver_km: 0.643201
+    hour: 0.023916
+    rain_mm: 5.801161
+    surge: 0.075449
+    road_closures: 0.012157
+  most_drifted_feature: "rain_mm"
+  mae_by_group:
+    'Airport': 2.986556
+    'Old City': 3.110611
+    'Tech Park': 8.976728
+  worst_served_group: "Tech Park"
+  mae_v1_on_check: 5.039065
+  mae_v2_on_check: 2.014329
+  decision: "promote"
