@@ -37,10 +37,11 @@ data_issues:
     true_levels: null
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  tracking:
+  experiment_name: "mp116-pickup-eta"
+  best_run_id: "b05c2ade8a3e48eb81bdc992ef747db0"
+  registered_model_name: "mp116-pickup-model"
+  champion_version: 1
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
