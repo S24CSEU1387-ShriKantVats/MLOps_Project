@@ -37,9 +37,8 @@ data_issues:
     true_levels: null
 
 tracking:
-  tracking:
   experiment_name: "mp116-pickup-eta"
-  best_run_id: "b05c2ade8a3e48eb81bdc992ef747db0"
+  best_run_id: "332a5aa82ec34c93b4cc31c4baa93a2b"
   registered_model_name: "mp116-pickup-model"
   champion_version: 1
 
